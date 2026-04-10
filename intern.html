@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Internship Presentation</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background: url('https://images.unsplash.com/photo-1557683316-973673baf926?auto=format&fit=crop&w=1950&q=80') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+      padding: 50px;
+    }
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      backdrop-filter: blur(15px);
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 40px;
+    }
+    h1 {
+      font-size: 2.8em;
+      text-align: center;
+      background: linear-gradient(90deg, #ff5858, #00c6ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 30px;
+    }
+    h2 {
+      font-size: 1.8em;
+      margin-top: 30px;
+      margin-bottom: 15px;
+      border-bottom: 2px solid rgba(255,255,255,0.2);
+      padding-bottom: 8px;
+    }
+    section {
+      margin-bottom: 30px;
+    }
+    p, li {
+      font-size: 1.05em;
+      line-height: 1.6;
+      color: #f0f0f0;
+    }
+    ol {
+      padding-left: 20px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    figure {
+      margin: 20px auto;
+      text-align: center;
+    }
+    img {
+      max-width: 100%;
+      border-radius: 10px;
+      border: 1px solid rgba(255,255,255,0.2);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+    figcaption {
+      margin-top: 8px;
+      font-size: 0.95em;
+      color: #ddd;
+    }
+    .footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 0.9em;
+      color: #ccc;
+    }
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.image-grid figure {
+  margin: 0;
+  text-align: center;
+}
+
+.home-button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 24px;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 1.1em;
+  backdrop-filter: blur(6px);
+  transition: all 0.3s ease;
+}
+.home-button:hover {
+  background: rgba(255, 255, 255, 0.3);
+  color: #000;
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1><i class="fas fa-microphone-alt"></i> Internship Presentation</h1>
+
+    <section>
+      <h2>Research Background</h2>
+      <p>Emotional expression in speech plays a vital role in communication. Previous studies using Japanese noise-vocoded speech suggested that temporal amplitude envelopes provide crucial perceptual cues for urgency. However, their effect on Mandarin speech remains unclear.</p>
+    </section>
+
+    <section>
+      <h2>Research Objective</h2>
+      <p>This study investigates whether temporal amplitude envelope cues in Mandarin speech affect emotion perception, using both original and noise-vocoded samples.</p>
+    </section>
+
+    <section>
+      <h2>Methodology</h2>
+      <ol>
+        <li>Generate noise-vocoded speech from normalized audio samples.</li>
+        <li>Conduct listening experiments with 5 native Mandarin speakers in a soundproof room.</li>
+        <li>Participants label 50 samples each from original and vocoded speech.</li>
+      </ol>
+    </section>
+    <section>
+  <figure>
+    <img src="static/img/noise_vocoded_process.png" alt="Noise-Vocoded Speech Generation Diagram">
+    <figcaption>Figure 5: Schematic diagram of noise-vocoded speech synthesis</figcaption>
+  </figure>
+</section>
+<section>
+  <h2>Experimental Results</h2>
+  <div class="image-grid">
+    <figure>
+      <img src="static/img/original_accuracy.png" alt="Original Speech Emotion Accuracy">
+      <figcaption>Figure 1: Accuracy of emotion recognition in original speech</figcaption>
+    </figure>
+    <figure>
+      <img src="static/img/vocoded_accuracy.png" alt="Vocoded Speech Emotion Accuracy">
+      <figcaption>Figure 2: Accuracy of emotion recognition in noise-vocoded speech</figcaption>
+    </figure>
+    <figure>
+      <img src="static/img/original_confusion.png" alt="Original Speech Emotion Confusion">
+      <figcaption>Figure 3: Emotion classification tendencies in original speech</figcaption>
+    </figure>
+    <figure>
+      <img src="static/img/vocoded_confusion.png" alt="Vocoded Speech Emotion Confusion">
+      <figcaption>Figure 4: Emotion classification tendencies in vocoded speech</figcaption>
+    </figure>
+  </div>
+</section>
+
+    <section>
+      <h2>Conclusion</h2>
+      <ul>
+        <li>Temporal amplitude envelope cues affect emotion perception in Mandarin speech.</li>
+        <li>Classification trends in noise-vocoded speech resemble those in original speech.</li>
+        <li>Some consistent confusions were observed (e.g., happy → surprise, angry → surprise).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Reference</h2>
+      <p>Unoki, Y., Kawamura, M., Kitani, S., Kobayashi, M., & Akagi, M. (2019). “Examination of amplitude envelope cues contributing to perception of urgency in speech.” Acoustical Society of Japan, Noise & Vibration Committee.</p>
+    </section>
+    <div style="text-align: center; margin-top: 30px;">
+  <a href="index.html" class="home-button">
+    <i class="fas fa-home"></i> Back to Home
+  </a>
+</div>
+    <div class="footer">
+      SHIKARU © 2025 | JAIST
+    </div>
+  </div>
+
+</body>
+</html>
