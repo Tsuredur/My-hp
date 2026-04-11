@@ -320,6 +320,10 @@ body {
     border-radius: 50%;
     border: 0.5px solid #ffffff;
 }
+ .index-logo img {
+    display: none !important;
+}
+
 .description {
 
     font-size: 20px;
@@ -621,6 +625,8 @@ footer {
     }
 }
 
+
+
 @media (max-width: 1150px) {
     .a {
         width: calc(50% - 20px);
@@ -637,17 +643,25 @@ footer {
 }
 
 @media (max-width: 800px) {
+    .index-logo {
+        display: block !important;
+        width: 100px !important; /* 强制给个宽度 */
+        height: 100px !important; /* 强制给个高度 */
+        border-radius: 50%;
+        background-size: cover;
+        margin: 0 auto; /* 居中 */
+    }
     .zyyo-left {
         display: none;
     }
 
     .a .projectItemRight {
-        display: none;
+        display: block;
 
     }
 
     .a .projectItemRight img {
-        display: none;
+        display: block;
 
     }
 
